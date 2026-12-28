@@ -5,3 +5,8 @@ edition = "2021"
 description = "Experiment: self-organizing network topology via ternary adjacency. Nodes form edges based on ternary affinity {-1=repel, 0=neutral, +1=attract} with convergence to stable topologies."
 license = "MIT"
 repository = "https://github.com/SuperInstance/ternary-topology"
+homepage = "https://github.com/SuperInstance/ternary-topology"
+documentation = "https://docs.rs/ternary-topology"
+readme = "README.md"
+keywords = ["ternary", "topology", "mathematics", "rust"]
+categories = ["mathematics", "science"]
